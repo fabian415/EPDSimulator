@@ -1,0 +1,10 @@
+2026/06/10 11:09:46 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa1
+2026/06/10 11:09:46 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa9
+2026/06/10 11:09:46 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaa10
+2026/06/10 11:09:47 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa4
+2026/06/10 11:09:47 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa8
+2026/06/10 11:09:47 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa2
+2026/06/10 11:09:47 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa7
+2026/06/10 11:09:47 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa5
+2026/06/10 11:09:47 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa3
+2026/06/10 11:09:47 [WARN] MQTT Client Lost Connection. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa6

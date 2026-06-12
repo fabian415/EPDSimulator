@@ -1,0 +1,15 @@
+2026/06/03 09:04:55 [INFO] Read Config Success.
+2026/06/03 09:13:10 [INFO] Read Config Success.
+2026/06/03 09:24:30 [INFO] Read Config Success.
+2026/06/03 09:30:39 [INFO] Read Config Success.
+2026/06/03 09:30:48 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa1
+2026/06/03 09:30:48 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa2
+2026/06/03 10:10:42 [INFO] Read Config Success.
+2026/06/03 10:10:49 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa1
+2026/06/03 10:10:49 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa2
+2026/06/03 10:18:17 [INFO] Read Config Success.
+2026/06/03 10:18:23 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa1
+2026/06/03 10:18:23 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa2
+2026/06/03 11:17:42 [INFO] Read Config Success.
+2026/06/03 11:17:51 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa1
+2026/06/03 11:17:51 [INFO] MQTT Client Connection Success. IP: 172.22.12.124 | clientId: 0000aaaaaaaaaaa2

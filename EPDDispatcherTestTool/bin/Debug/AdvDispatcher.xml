@@ -1,0 +1,291 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>AdvDispatcher</name>
+    </assembly>
+    <members>
+        <member name="P:AdvDispatcher.EPDDispatcher.ProcessStateListener">
+            <summary>
+            Callback function while transmit image
+            </summary>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.GetDevices(System.Collections.Generic.List{AdvDispatcher.model.Device}@)">
+            <summary>
+            Get all EPD devices.
+            </summary>
+            <param name="devices">User need to provide an empty device list. The resulting data will put into this list. </param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -97: Not Initial Error.
+            -98: Unknown reason.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.GetDevice(AdvDispatcher.model.Device@,System.String)">
+            <summary>
+            Get an EPD device using a mac address.
+            </summary>
+            <param name="device">User need to provide an empty device list. The resulting data will put into this list. </param>
+            <param name="mac">EPD MAC address. Mac address should contain 16 characters.</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -3: Device not found.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.DeleteDevice(System.String)">
+            <summary>
+            Delete an EPD device using a mac address.
+            </summary>
+            <param name="mac">EPD MAC address. Mac address should contain 16 characters.</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -3: Device not found.
+            -7: Device delete error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.DrawImage(System.String@,System.Drawing.Bitmap,System.String,System.Int32,System.Boolean,System.Boolean,System.Boolean)">
+            <summary>
+            Draw image on a specific EPD device.
+            </summary>
+            <param name="transaction">User need to provide an empty string. The resulting transaction id will put into this string. </param>
+            <param name="image">Image file</param>
+            <param name="mac">EPD MAC address. Mac address should contain 16 characters.</param>
+            <param name="page">EPD page</param>
+            <param name="refresh">Whether directly refresh image or not</param>
+            <param name="isBSC">Whether image is pre-processed by BSC adjustment or not</param>
+            <param name="isDither">Whether image is pre-processed by Dithering or not</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -2: FTP upload image failure.
+            -3: Device not found.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.DrawImage(System.String@,System.Drawing.Bitmap,System.String)">
+            <summary>
+            Draw image on a specific EPD device (Default page 1, directly refresh image, and image is pre-processed by BSC adjustment and dithering).
+            </summary>
+            <param name="transaction">User need to provide an empty string. The resulting transaction id will put into this string. </param>
+            <param name="image">Image file</param>
+            <param name="mac">EPD MAC address. Mac address should contain 16 characters.</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -2: FTP upload image failure.
+            -3: Device not found.
+            -4: FTP connect failure.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.DrawImage(System.String@,System.Drawing.Bitmap,System.String,System.Int32)">
+            <summary>
+            Draw image on a specific EPD device (Directly refresh image, and image is pre-processed by BSC adjustment and dithering).
+            </summary>
+            <param name="transaction">User need to provide an empty string. The resulting transaction id will put into this string. </param>
+            <param name="image">Image file</param>
+            <param name="mac">EPD MAC address. Mac address should contain 16 characters.</param>
+            <param name="page">EPD page</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -2: FTP upload image failure.
+            -3: Device not found.
+            -4: FTP connect failure.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.DrawImage(System.String@,System.Drawing.Bitmap,System.String,System.Int32,System.Boolean)">
+            <summary>
+            Draw image on a specific EPD device. (Image is pre-processed by BSC adjustment and dithering)
+            </summary>
+            <param name="transaction">User need to provide an empty string. The resulting transaction id will put into this string. </param>
+            <param name="image">Image file</param>
+            <param name="mac">EPD MAC address. Mac address should contain 16 characters.</param>
+            <param name="page">EPD page</param>
+            <param name="refresh">Whether directly refresh image or not</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -2: FTP upload image failure.
+            -3: Device not found.
+            -4: FTP connect failure.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.DrawImage(System.String@,System.Drawing.Bitmap,System.String,System.Int32,System.Boolean,System.Boolean)">
+            <summary>
+            Draw image on a specific EPD device (Image is pre-processed by BSC adjustment).
+            </summary>
+            <param name="transaction">User need to provide an empty string. The resulting transaction id will put into this string. </param>
+            <param name="image">Image file</param>
+            <param name="mac">EPD MAC address. Mac address should contain 16 characters.</param>
+            <param name="page">EPD page</param>
+            <param name="refresh">Whether directly refresh image or not</param>
+            <param name="isDither">Whether image is pre-processed by Dithering or not</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -2: FTP upload image failure.
+            -3: Device not found.
+            -4: FTP connect failure.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.ChangePage(System.String@,System.String,System.Int32)">
+            <summary>
+            Change a specific EPD device's page.
+            </summary>
+            <param name="transaction">User need to provide an empty string. The resulting transaction id will put into this string. </param>
+            <param name="mac">EPD MAC address</param>
+            <param name="page">EPD page</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -3: Device not found.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.WriteNodeSync(System.String@,System.String,System.Int32)">
+            <summary>
+            Write a node sync period value on a specific device.
+            </summary>
+            <param name="transaction">User need to provide an empty string. The resulting transaction id will put into this string. </param>
+            <param name="mac">EPD MAC address</param>
+            <param name="value">Node sync period value (Unit: seconds). Value range should be from 20 to 65535.</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -3: Device not found.
+            -5: Mac address format error.
+            -6: Node sync value error.
+            -8: Database insert error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.ReadNodeSync(System.Int32@,System.String)">
+            <summary>
+            Read a node sync period value on a specific device.
+            </summary>
+            <param name="value">User need to provide an integer. The resulting node sync period value will put into this integer.</param>
+            <param name="mac">EPD MAC address</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -3: Device not found.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.CancelJobs(System.String)">
+            <summary>
+            Cancel current jobs on a specific device.
+            </summary>
+            <param name="mac">EPD MAC address</param>
+            <returns>
+             0: Query success.
+            -1: MQTT client not found.
+            -3: Device not found.
+            -5: Mac address format error.
+            -97: Not Initial Error.
+            -99: Query timeout.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.GetServerVersion(System.String@)">
+            <summary>
+            Get server version.
+            </summary>
+            <param name="value">User need to provide a string. The resulting server version will put into this string.</param>
+            <returns>
+             0: Query success.
+            -97: Not Initial Error.
+            
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+        <member name="M:AdvDispatcher.EPDDispatcher.waitUtilResponse(System.String,System.Int32)">
+            <summary>
+            Wait until worker response.
+            </summary>
+            <param name="transId">Transaction ID</param>
+            <param name="waitTime">Waiting time. Unit: seconds</param>
+            <returns>
+            if null, then timeout.
+            </returns>
+            <remarks>
+            For use with local systems
+            </remarks>
+        </member>
+    </members>
+</doc>

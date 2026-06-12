@@ -1,0 +1,10 @@
+{
+  "brokerIP": "172.22.12.160",
+  "brokerPort": 1883,
+  "brokerUser": "admin",
+  "brokerPassword": "6d1467ed-d69f-4b52-9a81-b25f9483015d",
+  "brokerClientId": "_DS410_host_monitor_",
+  "url": "http://172.22.12.160:8080",
+  "user": "root",
+  "password": "P@ssw0rd"
+}
